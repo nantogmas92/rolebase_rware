@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "rolebase_rware: warehouse environment for role-based multi-robot warehouse coordination"
+type: software
+authors:
+  - family-names: Nantogma
+    given-names: Sulemana
+    affiliation: "Electronic Information & Interdisciplinary Research Institute, Yango University, Fuzhou, China"
+  - family-names: Imrana
+    given-names: Yakubu
+    affiliation: "College of Artificial Intelligence, Fujian University Engineering Research Center of Spatial Data Mining and Application, Yango University, Fuzhou, China"
+  - family-names: Xu
+    given-names: Xiaorong
+    affiliation: "Yango University, Fuzhou, China"
+  - family-names: Obiri
+    given-names: Isaac Amankona
+    affiliation: "School of Software, Quanzhou University of Information Engineering, Quanzhou, China"
+  - family-names: Liang
+    given-names: Anhui
+    affiliation: "Electronic Information & Interdisciplinary Research Institute, Yango University, Fuzhou, China"
+repository-code: "https://github.com/nantogmas92/rolebase_rware"
+license: Apache-2.0
+keywords:
+  - multi-agent reinforcement learning
+  - warehouse automation
+  - robotic mobile fulfilment system
+  - multi-robot coordination
+preferred-citation:
+  type: article
+  title: "Role-based multi-robot warehouse coordination with reinforcement learning assisted task selection"
+  authors:
+    - family-names: Nantogma
+      given-names: Sulemana
+    - family-names: Imrana
+      given-names: Yakubu
+    - family-names: Xu
+      given-names: Xiaorong
+    - family-names: Obiri
+      given-names: Isaac Amankona
+    - family-names: Liang
+      given-names: Anhui
+  journal: "Scientific Reports"
+  publisher:
+    name: "Nature Publishing Group"
+  volume: 16
+  issue: "1"
+  start: 33218
+  year: 2026
+  month: 8
+  doi: "10.1038/s41598-026-63868-3"
+  url: "https://www.nature.com/articles/s41598-026-63868-3"
